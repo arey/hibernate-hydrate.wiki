@@ -1,9 +1,13 @@
 ## Maven
-Hibernate Hydrate uses Apache Maven as a build tool. 
+
+Hibernate Hydrate uses [Apache Maven](http://maven.apache.org/) as a build tool.
+
+To build Hibernate Hydrate from sources, a simple ``mvn clean install`` is required.
 
 ## Continuous Integration
 
-Hibernate Hydrate uses Cloudbees for continuous integration builds whenever code is pushed into GitHub.
+Hibernate Hydrate uses [Cloudbees](http://www.cloudbees.com/) for continuous integration builds whenever code is pushed into GitHub.
+Cloudbees platform is built on [Jenkins](http://jenkins-ci.org/).
 
 The public Cloudbees interface can be accessed using this URL:
 [https://javaetmoi.ci.cloudbees.com/job/Hibernate%20Hydrate/](https://javaetmoi.ci.cloudbees.com/job/Hibernate%20Hydrate/)
