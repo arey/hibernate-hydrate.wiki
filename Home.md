@@ -1,3 +1,3 @@
 Welcome to the hibernate-hydrate wiki!
 
-* [Building the project](Build)
+* [Building the project](wiki/Build)
