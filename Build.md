@@ -12,4 +12,4 @@ Cloudbees platform is built on [Jenkins](http://jenkins-ci.org/).
 The public Cloudbees interface can be accessed using this URL:
 [https://javaetmoi.ci.cloudbees.com/job/Hibernate%20Hydrate/](https://javaetmoi.ci.cloudbees.com/job/Hibernate%20Hydrate/)
 
-![Build on CloudBees DEV@Cloud](http://javaetmoi.com/wp-content/uploads/2012/03/CloudBees-Button-Built-on-CB-1.png)
+![Build on CloudBees](http://javaetmoi.com/wp-content/uploads/2012/03/CloudBees-Button-Built-on-CB-1.png)
