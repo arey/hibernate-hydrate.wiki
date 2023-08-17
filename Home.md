@@ -16,6 +16,4 @@ A single helper class, or 2 if you are using full JPA with Hibernate as provider
 
 * [Building the project](wiki/Build)
 
-![Build on CloudBees](http://javaetmoi.com/wp-content/uploads/2012/03/CloudBees-Button-Built-on-CB-1.png)
-
-* BuildHive status : [![Build Status](https://buildhive.cloudbees.com/job/arey/job/hibernate-hydrate/badge/icon)](https://buildhive.cloudbees.com/job/arey/job/hibernate-hydrate/)
+[![Build Status](https://github.com/arey/hibernate-hydrate/actions/workflows/build.yml/badge.svg)](https://github.com/arey/hibernate-hydrate/actions/workflows/build.yml)
